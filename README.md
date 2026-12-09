@@ -1,12 +1,12 @@
 <div align="center">
   <img src="resources/icon.png" alt="INBOX.EU Mail" width="160" />
   <h1>INBOX.EU Mail</h1>
-  <p><strong>Desktop email for INBOX.EU and other secure IMAP/SMTP accounts.</strong></p>
+  <p><strong>Desktop email for Gmail, INBOX.EU and any other IMAP/SMTP account.</strong></p>
   <p><sub>Windows · Apple Silicon macOS · Linux</sub></p>
 </div>
 
-INBOX.EU Mail brings your email accounts, attachments and unfinished messages into
-one desktop workspace. Use a unified view or work with each mailbox separately,
+INBOX.EU Mail brings Gmail, INBOX.EU and your other email accounts, their
+attachments and your unfinished messages into one desktop workspace. Use a unified view or work with each mailbox separately,
 with a local mail cache and direct connections to your email provider.
 
 ## Download
@@ -18,20 +18,25 @@ with a local mail cache and direct connections to your email provider.
   AppImage requires FUSE 2; DEB is for compatible Debian/Ubuntu systems.
 
 The links show the currently published versions. Microsoft Store and direct-download
-The links show the currently published versions. Microsoft Store and direct-download
-releases can become available at different times. Production packages offer
-INBOX.EU and Other IMAP/SMTP accounts, with INBOX.EU selected by default. A compatible
-account with secure IMAP/SMTP access is required. Signing in with a Google or
-Microsoft account is not available in these releases; a Gmail mailbox can be
-added as Other IMAP/SMTP with a Google app password.
+releases can become available at different times. Every package offers three
+account types: **Google** (Gmail and Google Workspace, sign in with Google),
+**INBOX.EU** and **Other IMAP/SMTP**. Microsoft account sign-in (Outlook.com,
+Microsoft 365) is not available yet.
 
 ## Works with your mail provider
 
-INBOX.EU Mail is built for [INBOX.EU](https://www.inbox.eu), and it also works
-with **any other provider that offers secure IMAP/SMTP access** — your
-company's mail server, the mailbox that came with your web hosting, or another
-email service (Gmail included, with a Google app password).
+INBOX.EU Mail is built for [INBOX.EU](https://www.inbox.eu), signs in to
+**Gmail and Google Workspace** with your Google account, and works with **any
+other provider that offers secure IMAP/SMTP access** — your company's mail
+server, the mailbox that came with your web hosting, or another email service.
 
+- **Google (Gmail and Google Workspace)** — choose **Sign in with Google** and
+  approve access in your browser; the app never sees your Google password.
+  Labels with their Gmail colors, stars, the Primary inbox with Promotions,
+  Social, Updates and Forums, Sent, Drafts and All Mail stay in sync with
+  Gmail. Access is verified by Google; **Sign out** removes it at Google
+  again, and an expired sign-in is renewed without losing your cache,
+  signature or settings.
 - **INBOX.EU** — enter your address and password; the server settings are
   already built in.
 - **Other IMAP/SMTP** — enter your email address and choose **Find mail
@@ -55,8 +60,8 @@ email service (Gmail included, with a Google app password).
   trusted on your computer work too. Both servers are tested before an
   account is saved, with plain-language explanations when something fails
   (wrong port, security mode, certificate or password).
-- **Helpful about special cases** — Gmail and Google Workspace mailboxes get
-  guidance for Google app passwords; Outlook.com and Microsoft 365 mailboxes
+- **Helpful about special cases** — a Gmail or Google Workspace address
+  entered as Other IMAP/SMTP is offered **Sign in with Google instead**; Outlook.com and Microsoft 365 mailboxes
   are recognized and explained (Microsoft accepts only its own sign-in, which
   is not supported yet); Proton (needs the paid Bridge) and Tuta (no IMAP/SMTP)
   are explained instead of failing with an unclear error.
@@ -65,8 +70,8 @@ email service (Gmail included, with a Google app password).
 
 ## Highlights
 
-- **Several accounts, one workspace** — INBOX.EU and other IMAP/SMTP accounts
-  side by side, with a unified view across accounts and folders.
+- **Several accounts, one workspace** — Gmail, INBOX.EU and other IMAP/SMTP
+  accounts side by side, with a unified view across accounts and folders.
 - **Keep conversations moving** — minimize several new messages, replies and
   forwards to a bottom dock while you browse; nothing is lost on quit.
 - **Write with context** — rich text, tables, inline pictures, Word/Excel paste,
@@ -84,8 +89,8 @@ email service (Gmail included, with a Google app password).
 
 ### Accounts
 
-- INBOX.EU and Other IMAP/SMTP accounts, with automatic settings discovery
-  ([above](#works-with-your-mail-provider)).
+- Google (Gmail and Google Workspace), INBOX.EU and Other IMAP/SMTP accounts,
+  with automatic settings discovery ([above](#works-with-your-mail-provider)).
 - Several accounts at once: a unified **All** view, or each account with its
   own folder tree. Provider badges identify every account at a glance.
 - Choose which folders of each account appear in **All**.
@@ -106,8 +111,10 @@ email service (Gmail included, with a Google app password).
 - Compact or comfortable rows and your choice of list order; the list never
   jumps under you while new mail arrives or you read and flag messages.
 - Inbox rows show the sender; Sent and Drafts show the recipients.
-- **Sender check** — DKIM, SPF and DMARC are verified on your device. Verified
-  senders are marked; a forged sender gets a red shield and a warning.
+- **Sender check** — DKIM, SPF and DMARC are verified on your device, with the
+  records looked up through trusted secure DNS (Google and Cloudflare over
+  HTTPS; your computer's DNS can be chosen in Settings). Verified senders are
+  marked; a forged sender gets a red shield and a warning.
 - **Remote images only from people you know** — tracking images load by
   default only from people you have written to, and only when the message
   really comes from them. Spam and forged mail always hide them. You can show
@@ -128,8 +135,9 @@ email service (Gmail included, with a Google app password).
 - **Search** downloaded mail by words, `"exact phrases"` and `OR`, across
   subject, people and message text, in any language. Search one folder or
   **All**, combined with a label filter.
-- **Labels** — mark messages Important on every account; INBOX.EU accounts
-  add up to ten named, colored labels, usable as one-click filters.
+- **Labels** — mark messages Important on every account; Gmail labels keep
+  their names and colors, and INBOX.EU accounts add up to ten named, colored
+  labels — all usable as one-click filters.
 - **Multi-select like a file manager** — Ctrl/Cmd-click, Shift-click,
   Shift+arrow keys, Page Up/Down, Home/End and Ctrl/Cmd+A. Mark, move or
   delete the selection, or drag it onto a folder.
@@ -201,7 +209,7 @@ email service (Gmail included, with a Google app password).
 - Downloaded mail, search data and settings stay on your device; messages,
   drafts and actions synchronize with your provider. No analytics or
   third-party tracking.
-- Passwords and tokens are kept in the operating system's secure storage.
+- Passwords and Google sign-in tokens are kept in the operating system's secure storage.
 - Remote images load through a guarded local loader that sends no cookies or
   mailbox credentials.
 - Updates: the Microsoft Store updates the Windows app; other packages check
